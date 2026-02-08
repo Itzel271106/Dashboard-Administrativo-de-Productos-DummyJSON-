@@ -1,0 +1,145 @@
+:root {
+    --primary: #0f172a;
+    --secondary: #1e293b;
+    --accent: #3b82f6;
+    --success: #22c55e;
+    --danger: #ef4444;
+    --bg: #f1f5f9;
+    --text: #334155;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--primary);
+    color: var(--white);
+    padding: 15px 25px;
+}
+
+.top-bar h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.search-box {
+    display: flex;
+    gap: 5px;
+}
+
+.search-box input {
+    padding: 7px 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+.search-box button {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 7px 12px;
+    border-radius: 6px;
+}
+
+.btn-primary {
+    background: var(--success);
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.filters {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+}
+
+.filters select {
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: 1px solid #cbd5f5;
+    background: white;
+}
+
+main {
+    padding: 0 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,.05);
+}
+
+thead {
+    background: var(--secondary);
+    color: white;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+tbody tr:hover {
+    background: #f8fafc;
+}
+
+td img {
+    width: 55px;
+    border-radius: 6px;
+}
+
+td button {
+    border: none;
+    padding: 6px 8px;
+    border-radius: 6px;
+    margin: 0 3px;
+    color: white;
+}
+
+td button:first-child {
+    background: var(--accent);
+}
+
+td button:last-child {
+    background: var(--danger);
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.pagination button {
+    background: var(--secondary);
+    color: white;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 6px;
+}
+
+#pageInfo {
+    font-weight: 500;
+}
